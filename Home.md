@@ -12,7 +12,6 @@ Finally Fingon gives an easy access to basic assistive technologies for the visu
   * [Features](https://github.com/peveuve/fingon/wiki/Features)
   * [Installation](https://github.com/peveuve/fingon/wiki/How_to_install)
   * [Limitations](https://github.com/peveuve/fingon/wiki/Limitations)
-  * [Supported_configurations] 
 
 
 ## Advanced usage
