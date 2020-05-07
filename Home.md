@@ -17,7 +17,7 @@ Finally Fingon gives an easy access to basic assistive technologies for the visu
 ## Advanced usage
 
   * [How to use another JSAPI implementation](https://github.com/peveuve/fingon/wiki/How_to_use_another_JSAPI_implementation)
-  * [How_to_customize_the_audio_rendering](https://github.com/peveuve/fingon/wiki/How-to-customize-the-audio-rendering)
+  * [How to customize the audio rendering](https://github.com/peveuve/fingon/wiki/How-to-customize-the-audio-rendering)
   * [How_to_deactivate_the_auxiliary_look_and_feel_on_the_fly] 
   * [How_to_deactivate_the_rendering_of_a_component] 
   * [How_to_change_the_help_key] 
