@@ -2,7 +2,7 @@ You don't need to restart your application to remove the auxiliary look and feel
 
 ```
 LookAndFeel auxiliaryLaF = new FingonLookAndFeel();
-..._
+...
 UIManager.removeAuxiliaryLookAndFeel(auxiliaryLaF);
 SwingUtilities.updateComponentTreeUI(yourContainer);
 ```
